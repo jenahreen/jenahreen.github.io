@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.jenahreen.versets",
+    "sha256_cert_fingerprints": [
+      "2A:9C:E5:73:01:C9:FB:B0:2A:E4:E5:D1:55:A3:70:4D:A0:90:3F:87:DB:5C:DD:5C:D5:F9:9C:1A:A0:6B:82:39"
+    ]
+  }
+}]
